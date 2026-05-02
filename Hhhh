@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        font-family: 'Segoe UI', sans-serif;
+        text-align: center;
+        color: white;
+    }
+    .container {
+        margin-top: 100px;
+    }
+    h1 {
+        font-size: 40px;
+    }
+    p {
+        font-size: 20px;
+        max-width: 600px;
+        margin: auto;
+        line-height: 1.6;
+    }
+    .heart {
+        font-size: 50px;
+        animation: beat 1s infinite;
+    }
+    @keyframes beat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+    button {
+        margin-top: 30px;
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 25px;
+        background: white;
+        color: #ff4d6d;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Happy Birthday 🎂</h1>
+    <h2>Meri Baccha ❤️, Meri Piddi 💋</h2>
+
+    <p>
+        Aaj ka din mere liye bhi utna hi special hai jitni tum ho 💗<br><br>
+        Tum meri happiness ho, meri peace ho, meri aadat ho.<br><br>
+        Tumhare bina sab adhura lagta hai,  
+        aur tumhare saath sab perfect lagta hai ✨<br><br>
+        Thank you itna pyar dene ke liye 🫶<br><br>
+        Main hamesha tumhare saath rahunga 💞<br><br>
+        <b>I LOVE YOU SO MUCH ❤️</b>
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="showMessage()">Click Me 💌</button>
+
+    <p id="extra" style="display:none; margin-top:20px;">
+        Tum meri ho… aur hamesha meri hi rahogi 💋<br>
+        Happy Birthday once again meri Piddi 💗✨
+    </p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("extra").style.display = "block";
+}
+</script>
+
+</body>
+</html>
